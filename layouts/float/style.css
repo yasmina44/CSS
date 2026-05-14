@@ -1,0 +1,10 @@
+image{
+
+width: 300px !important;
+    height: 300px !important;
+    object-fit: cover;
+
+    float: right ;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
